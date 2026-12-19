@@ -1,0 +1,7 @@
+# pnpm 11+ reads build-script approvals from here, not from package.json.
+# Same set as before: only sharp runs its install script.
+allowBuilds:
+  sharp: true
+  core-js: false
+  esbuild: false
+  workerd: false
