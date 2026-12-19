@@ -25,10 +25,5 @@
     "posthog-js": "^1.407.2",
     "wrangler": "^4.129.0"
   },
-  "packageManager": "pnpm@10.34.9",
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "sharp"
-    ]
-  }
+  "packageManager": "pnpm@12.29.0"
 }
