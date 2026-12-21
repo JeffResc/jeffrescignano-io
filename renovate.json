@@ -21,6 +21,13 @@
       ],
       "matchCurrentVersion": "/^v?0\\./",
       "automerge": false
+    },
+    {
+      "description": "pnpm 12.30 refuses lockfile entries published less than a day ago (minimumReleaseAge), so wait a day before proposing npm updates. Otherwise CI fails on fresh releases and Renovate never re-runs it.",
+      "matchDatasources": [
+        "npm"
+      ],
+      "minimumReleaseAge": "1 day"
     }
   ]
 }
