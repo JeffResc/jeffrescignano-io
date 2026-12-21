@@ -25,5 +25,5 @@
     "posthog-js": "^1.407.2",
     "wrangler": "^4.129.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
